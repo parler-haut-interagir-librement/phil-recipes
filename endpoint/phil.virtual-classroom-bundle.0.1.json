@@ -12,7 +12,8 @@
                 },
                 "env": {
                     "BBB_URL": "https://bbb.example.com/bigbluebutton/api/",
-                    "BBB_SECRET": "change-me-to-the-shared-secret-of-the-server"
+                    "#1": "The shared secret of the BigBlueButton server (bbb-conf --secret), in .env.local or the secrets vault",
+                    "BBB_SECRET": ""
                 }
             },
             "files": {
@@ -50,7 +51,7 @@
                     "executable": false
                 }
             },
-            "ref": "33c55bfb018018fa15b680994e804ecf40bc48c5"
+            "ref": "53e37a2b8e6d175a539617f3a253d776d1330ab1"
         }
     }
 }
