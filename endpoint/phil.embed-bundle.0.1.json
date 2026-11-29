@@ -11,7 +11,8 @@
                     "config/": "%CONFIG_DIR%/"
                 },
                 "env": {
-                    "EMBED_KEY": "change-me-to-a-random-secret-of-32-bytes-or-more"
+                    "#1": "At least 32 random bytes, hex-encoded, in .env.local or the secrets vault: php -r 'echo bin2hex(random_bytes(32)), PHP_EOL;'",
+                    "EMBED_KEY": ""
                 }
             },
             "files": {
@@ -38,7 +39,7 @@
                     "executable": false
                 }
             },
-            "ref": "72c770dc8b4c1d7b4be75bf408a82e4432c7f659"
+            "ref": "1486016c24905c2f1a7941769e40fcf6e7b5c380"
         }
     }
 }
