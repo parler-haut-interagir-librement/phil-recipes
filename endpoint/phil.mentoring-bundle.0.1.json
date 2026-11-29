@@ -1,0 +1,14 @@
+{
+    "manifests": {
+        "phil/mentoring-bundle": {
+            "manifest": {
+                "bundles": {
+                    "Phil\\MentoringBundle\\PhilMentoringBundle": [
+                        "all"
+                    ]
+                }
+            },
+            "ref": "1a5d15dee6e6d3a03a745601af1af77189e8fa0b"
+        }
+    }
+}
