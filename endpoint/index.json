@@ -132,6 +132,9 @@
         "phil/mentions-bundle": [
             "0.1"
         ],
+        "phil/mentoring-bundle": [
+            "0.1"
+        ],
         "phil/moderation-bundle": [
             "0.1",
             "0.3"
