@@ -1,0 +1,34 @@
+{
+    "manifests": {
+        "phil/barcode-bundle": {
+            "manifest": {
+                "bundles": {
+                    "Phil\\BarcodeBundle\\PhilBarcodeBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/packages/phil_barcode.yaml": {
+                    "contents": [
+                        "# The barcodes of phil/barcode-bundle: see vendor/phil/barcode-bundle/doc/configuration.md for every option.",
+                        "# The values below are the defaults: uncomment one to change it.",
+                        "phil_barcode:",
+                        "    render:",
+                        "        # The width of the narrowest bar, in millimetres; 0.33 is the EAN nominal.",
+                        "        # module_width: 0.33",
+                        "    scanner:",
+                        "        # The key the handheld scanners press after each code: Enter or Tab.",
+                        "        # suffix_key: Enter",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "33cace6191a3a1c9844f91f51a223b804f40da3a"
+        }
+    }
+}
