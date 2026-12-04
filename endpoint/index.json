@@ -111,6 +111,9 @@
         "phil/identity-provider-google": [
             "0.1"
         ],
+        "phil/identity-provider-google-bundle": [
+            "0.1"
+        ],
         "phil/incident-mode-bundle": [
             "0.1"
         ],
@@ -143,7 +146,8 @@
             "0.1"
         ],
         "phil/newsletter-bundle": [
-            "0.1"
+            "0.1",
+            "0.5"
         ],
         "phil/onboarding-bundle": [
             "0.1"
