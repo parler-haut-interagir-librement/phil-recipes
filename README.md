@@ -27,6 +27,7 @@ A `composer require` of a package listed here then applies its recipe.
 |---|---|---|
 | `phil/accessibility-statement-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_accessibility_statement.yaml` and the routes of `config/routes/phil_accessibility_statement.yaml` |
 | `phil/audio-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_audio.yaml` |
+| `phil/barcode-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_barcode.yaml`, with its defaults commented |
 | `phil/calendar-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_calendar.yaml` and the routes of `config/routes/phil_calendar.yaml` |
 | `phil/circuit-breaker-bundle` | 0.2 | Registers the bundle, writes `config/packages/phil_circuit_breaker.yaml`, with its options and an example circuit commented |
 | `phil/commerce-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce.yaml` and the routes of `config/routes/phil_commerce.yaml` |

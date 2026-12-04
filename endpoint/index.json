@@ -13,6 +13,9 @@
         "phil/audio-bundle": [
             "0.1"
         ],
+        "phil/barcode-bundle": [
+            "0.1"
+        ],
         "phil/calendar-bundle": [
             "0.1"
         ],
