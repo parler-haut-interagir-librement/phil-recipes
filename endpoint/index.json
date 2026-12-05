@@ -52,6 +52,9 @@
         "phil/commerce-stored-value-bundle": [
             "0.1"
         ],
+        "phil/commerce-stripe-bundle": [
+            "0.1"
+        ],
         "phil/commerce-subscription-bundle": [
             "0.1"
         ],
@@ -105,6 +108,9 @@
             "0.1"
         ],
         "phil/helpdesk-bundle": [
+            "0.1"
+        ],
+        "phil/identity-provider-apple-bundle": [
             "0.1"
         ],
         "phil/identity-provider-bundle": [
