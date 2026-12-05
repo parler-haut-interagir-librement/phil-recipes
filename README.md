@@ -33,6 +33,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/commerce-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce.yaml` and the routes of `config/routes/phil_commerce.yaml` |
 | `phil/commerce-consignment-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce_consignment.yaml` |
 | `phil/commerce-reports-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce_reports.yaml` |
+| `phil/commerce-stripe-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce_stripe.yaml`, its keys read from Symfony secrets and the terminal options commented |
 | `phil/conversation-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_conversation.yaml` and the routes of `config/routes/phil_conversation.yaml`, and adds `PHIL_CONVERSATION_KEY` to `.env` |
 | `phil/cors-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_cors.yaml`, and adds `CORS_ALLOW_ORIGIN` to `.env` |
 | `phil/courses-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_courses.yaml` and the routes of `config/routes/phil_courses.yaml`, and adds `PHIL_COURSES_CONTENT_URL` and `PHIL_COURSES_HOME_PAGE` to `.env` |
@@ -48,6 +49,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/follow-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_follow.yaml` and the routes of `config/routes/phil_follow.yaml` |
 | `phil/forms-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_forms.yaml` and the routes of `config/routes/phil_forms.yaml` |
 | `phil/helpdesk-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_helpdesk.yaml` and the routes of `config/routes/phil_helpdesk.yaml` |
+| `phil/identity-provider-apple-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_identity_provider_apple.yaml` and the routes of `config/routes/phil_identity_provider_apple.yaml`, and adds `APPLE_SERVICES_ID`, `APPLE_TEAM_ID` and `APPLE_KEY_ID` to `.env` |
 | `phil/identity-provider-bundle` | 0.1, 0.3 | Registers the bundle, writes `config/packages/phil_identity_provider.yaml` and the routes of `config/routes/phil_identity_provider.yaml`; from 0.3, with `public_origin` read from `APP_PUBLIC_ORIGIN` |
 | `phil/identity-provider-google` | 0.1 | Registers the bundle, writes `config/packages/phil_identity_provider_google.yaml` and the routes of `config/routes/phil_identity_provider_google.yaml`, and adds `GOOGLE_CLIENT_ID` to `.env` |
 | `phil/incident-mode-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_incident_mode.yaml` and the routes of `config/routes/phil_incident_mode.yaml` |
