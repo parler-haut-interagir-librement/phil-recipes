@@ -82,6 +82,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/stockroom-bundle` | 0.1 | Registers the bundle and writes `config/packages/phil_stockroom.yaml` |
 | `phil/survey-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_survey.yaml` and the routes of `config/routes/phil_survey.yaml` |
 | `phil/terms-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_terms.yaml`, the routes of `config/routes/phil_terms.yaml` and `src/Terms/CurrentMember.php` and `src/Terms/Members.php`, the member services to fill |
+| `phil/trust-levels-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_trust_levels.yaml`, with the daily evaluation by Symfony Scheduler, and adds `TRUST_PSEUDONYMS_KEY` to `.env` |
 | `phil/user-secrets-bundle` | 0.1 | Registers the bundle and Symfony's KeyManagementBundle, writes `config/packages/phil_user_secrets.yaml` and `config/packages/key_management.yaml`, and adds `USER_SECRETS_KEY_2026` to `.env` |
 | `phil/ux-css` | 0.1 | Writes `config/packages/phil_ux_css.yaml`, which maps `dist/` in AssetMapper as `phil-ux` |
 | `phil/ux-easyadmin-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_ux_easy_admin.yaml` |

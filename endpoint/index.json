@@ -217,6 +217,9 @@
         "phil/terms-bundle": [
             "0.1"
         ],
+        "phil/trust-levels-bundle": [
+            "0.1"
+        ],
         "phil/usage-meter-bundle": [
             "0.1"
         ],
