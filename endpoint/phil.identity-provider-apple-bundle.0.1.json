@@ -27,8 +27,10 @@
                         "    team_id: '%env(APPLE_TEAM_ID)%'",
                         "    key_id: '%env(APPLE_KEY_ID)%'",
                         "    team_key: '%env(APPLE_TEAM_KEY)%'",
+                        "    # The endpoint of the notifications is registered at Apple on the primary App ID, which they are meant for:",
                         "    # notifications:",
                         "    #     enabled: true",
+                        "    #     audiences: ['%env(APPLE_APP_ID)%']",
                         ""
                     ],
                     "executable": false
@@ -43,7 +45,7 @@
                     "executable": false
                 }
             },
-            "ref": "0b76ec7824502acd4a9b91f2ea799ad0df316d2c"
+            "ref": "3d00cb6cb1f20d502d1f3baf86e156ddd4190cd8"
         }
     }
 }
