@@ -1,0 +1,40 @@
+{
+    "manifests": {
+        "phil/webmention-bundle": {
+            "manifest": {
+                "bundles": {
+                    "Phil\\WebmentionBundle\\PhilWebmentionBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/packages/phil_webmention.yaml": {
+                    "contents": [
+                        "# Webmentions received and sent by phil/webmention-bundle: see vendor/phil/webmention-bundle/doc/configuration.md for",
+                        "# every option. Mentions received wait for phil:webmention:verify: run it every minute, from cron or Symfony Scheduler.",
+                        "phil_webmention:",
+                        "    # The hosts whose pages accept mentions; until one is named, the endpoint accepts none.",
+                        "    # hosts: [example.com]",
+                        ""
+                    ],
+                    "executable": false
+                },
+                "config/routes/phil_webmention.yaml": {
+                    "contents": [
+                        "# The endpoint that receives mentions, POST only.",
+                        "phil_webmention:",
+                        "    resource: '@PhilWebmentionBundle/config/routes.php'",
+                        "    prefix: /webmention",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "5c8accbf0b1a925bd685bc95ec2f2454a34a691a"
+        }
+    }
+}
