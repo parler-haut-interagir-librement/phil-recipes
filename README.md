@@ -78,15 +78,19 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/short-link-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_short_link.yaml` and the routes of `config/routes/phil_short_link.yaml`, and adds `SHORT_LINK_HOST` and `SHORT_LINK_TARGET_HOST` to `.env` |
 | `phil/sites-console-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_sites_console.yaml` and the routes of `config/routes/phil_sites_console.yaml` |
 | `phil/slides` | 0.1 | Registers the bundle, writes `config/packages/phil_slides.yaml` and the routes of `config/routes/phil_slides.yaml` |
+| `phil/sms-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_sms.yaml`, with its consent store and webhooks commented |
 | `phil/status-page-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_status_page.yaml` and the routes of `config/routes/phil_status_page.yaml` |
 | `phil/stockroom-bundle` | 0.1 | Registers the bundle and writes `config/packages/phil_stockroom.yaml` |
 | `phil/survey-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_survey.yaml` and the routes of `config/routes/phil_survey.yaml` |
+| `phil/tasks-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_tasks.yaml`, with its team policy commented |
 | `phil/terms-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_terms.yaml`, the routes of `config/routes/phil_terms.yaml` and `src/Terms/CurrentMember.php` and `src/Terms/Members.php`, the member services to fill |
+| `phil/timeline-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_timeline.yaml`, with its store and a first timeline commented |
 | `phil/trust-levels-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_trust_levels.yaml`, with the daily evaluation by Symfony Scheduler, and adds `TRUST_PSEUDONYMS_KEY` to `.env` |
 | `phil/user-secrets-bundle` | 0.1 | Registers the bundle and Symfony's KeyManagementBundle, writes `config/packages/phil_user_secrets.yaml` and `config/packages/key_management.yaml`, and adds `USER_SECRETS_KEY_2026` to `.env` |
 | `phil/ux-css` | 0.1 | Writes `config/packages/phil_ux_css.yaml`, which maps `dist/` in AssetMapper as `phil-ux` |
 | `phil/ux-easyadmin-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_ux_easy_admin.yaml` |
 | `phil/waitlist-bundle` | 0.1 | Registers the bundle |
+| `phil/webmention-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_webmention.yaml`, with its hosts commented, and the route of `config/routes/phil_webmention.yaml` |
 | `phil/workshops-bundle` | 0.1 | Registers the bundle |
 
 ## Layout

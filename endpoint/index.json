@@ -205,6 +205,9 @@
         "phil/slides": [
             "0.1"
         ],
+        "phil/sms-bundle": [
+            "0.1"
+        ],
         "phil/status-page-bundle": [
             "0.1"
         ],
@@ -214,7 +217,13 @@
         "phil/survey-bundle": [
             "0.1"
         ],
+        "phil/tasks-bundle": [
+            "0.1"
+        ],
         "phil/terms-bundle": [
+            "0.1"
+        ],
+        "phil/timeline-bundle": [
             "0.1"
         ],
         "phil/trust-levels-bundle": [
@@ -236,6 +245,9 @@
             "0.1"
         ],
         "phil/waitlist-bundle": [
+            "0.1"
+        ],
+        "phil/webmention-bundle": [
             "0.1"
         ],
         "phil/workshops-bundle": [

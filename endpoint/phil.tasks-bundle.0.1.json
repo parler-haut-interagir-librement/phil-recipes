@@ -1,0 +1,31 @@
+{
+    "manifests": {
+        "phil/tasks-bundle": {
+            "manifest": {
+                "bundles": {
+                    "Phil\\TasksBundle\\PhilTasksBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/packages/phil_tasks.yaml": {
+                    "contents": [
+                        "# The kanban boards of phil/tasks-bundle, in four tables of the \"default\" DBAL connection: see",
+                        "# vendor/phil/tasks-bundle/doc/installation.md for their migration and doc/configuration.md for every option.",
+                        "phil_tasks:",
+                        "    # The service, a TeamPolicyInterface, that says who belongs to a team and who manages it; until it is set, every",
+                        "    # member belongs to every team and manages it.",
+                        "    # policy: App\\Tasks\\TeamPolicy",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "043de2a2e56e3019cbd649e8852ff798065a30e4"
+        }
+    }
+}
