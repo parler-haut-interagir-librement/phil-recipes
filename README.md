@@ -25,6 +25,7 @@ A `composer require` of a package listed here then applies its recipe.
 
 | Package | Versions | What the recipe does |
 |---|---|---|
+| `phil/abandoned-cart-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_abandoned_cart.yaml`, turned off until the sender and the sending are given |
 | `phil/accessibility-statement-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_accessibility_statement.yaml` and the routes of `config/routes/phil_accessibility_statement.yaml` |
 | `phil/audio-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_audio.yaml` |
 | `phil/barcode-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_barcode.yaml`, with its defaults commented |
@@ -73,6 +74,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/reviews-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_reviews.yaml` and the routes of `config/routes/phil_reviews.yaml` |
 | `phil/saml-sp-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_saml_sp.yaml` and the routes of `config/routes/phil_saml_sp.yaml`, and adds `SAML_SP_CERTIFICATE` and `SAML_SP_PRIVATE_KEY` to `.env` |
 | `phil/scheduling-poll-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_scheduling_poll.yaml` and the routes of `config/routes/phil_scheduling_poll.yaml`, and adds `SCHEDULING_POLL_LINK_KEY` to `.env` |
+| `phil/search-console-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_search_console.yaml`, with an example property commented |
 | `phil/settings-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_settings.yaml` and the routes of `config/routes/phil_settings.yaml` |
 | `phil/shifts-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_shifts.yaml` and the routes of `config/routes/phil_shifts.yaml` |
 | `phil/short-link-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_short_link.yaml` and the routes of `config/routes/phil_short_link.yaml`, and adds `SHORT_LINK_HOST` and `SHORT_LINK_TARGET_HOST` to `.env` |
