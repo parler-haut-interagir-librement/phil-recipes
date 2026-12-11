@@ -27,6 +27,7 @@ A `composer require` of a package listed here then applies its recipe.
 |---|---|---|
 | `phil/abandoned-cart-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_abandoned_cart.yaml`, turned off until the sender and the sending are given |
 | `phil/accessibility-statement-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_accessibility_statement.yaml` and the routes of `config/routes/phil_accessibility_statement.yaml` |
+| `phil/assessment-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_assessment.yaml` and the routes of `config/routes/phil_assessment.yaml`, under `/assessment` |
 | `phil/audio-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_audio.yaml` |
 | `phil/barcode-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_barcode.yaml`, with its defaults commented |
 | `phil/calendar-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_calendar.yaml` and the routes of `config/routes/phil_calendar.yaml` |
@@ -38,6 +39,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/conversation-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_conversation.yaml` and the routes of `config/routes/phil_conversation.yaml`, and adds `PHIL_CONVERSATION_KEY` to `.env` |
 | `phil/cors-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_cors.yaml`, and adds `CORS_ALLOW_ORIGIN` to `.env` |
 | `phil/courses-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_courses.yaml` and the routes of `config/routes/phil_courses.yaml`, and adds `PHIL_COURSES_CONTENT_URL` and `PHIL_COURSES_HOME_PAGE` to `.env` |
+| `phil/currency-display` | 0.1 | Registers the bundle, writes `config/packages/phil_currency_display.yaml` and the route of the currency menu in `config/routes/phil_currency_display.yaml` |
 | `phil/data-table-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_data_table.yaml` and the routes of `config/routes/phil_data_table.yaml` |
 | `phil/document-import-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_document_import.yaml` |
 | `phil/email-address-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_email_address.yaml` and the routes of `config/routes/phil_email_address.yaml` |

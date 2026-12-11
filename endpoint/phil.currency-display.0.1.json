@@ -1,0 +1,39 @@
+{
+    "manifests": {
+        "phil/currency-display": {
+            "manifest": {
+                "bundles": {
+                    "Phil\\CurrencyDisplay\\PhilCurrencyDisplayBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/packages/phil_currency_display.yaml": {
+                    "contents": [
+                        "# The indicative prices of phil/currency-display: the Bank of Canada's rates, cached for the day in cache.app, and the",
+                        "# currencies CAD, USD and EUR in the menu. See vendor/phil/currency-display/doc/configuration.md for every option.",
+                        "phil_currency_display: ~",
+                        ""
+                    ],
+                    "executable": false
+                },
+                "config/routes/phil_currency_display.yaml": {
+                    "contents": [
+                        "# The answer of the currency menu, which keeps the visitor's choice in a cookie: POST /currency.",
+                        "phil_currency_display:",
+                        "    resource: '@PhilCurrencyDisplayBundle/config/routes.php'",
+                        "    prefix: /currency",
+                        "    trailing_slash_on_root: false",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "30ed335818e212ffc0ccb7b3539c4c02c650117a"
+        }
+    }
+}
