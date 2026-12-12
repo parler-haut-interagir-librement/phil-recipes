@@ -36,6 +36,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/commerce-consignment-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce_consignment.yaml` |
 | `phil/commerce-reports-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce_reports.yaml` |
 | `phil/commerce-stripe-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce_stripe.yaml`, its keys read from Symfony secrets and the terminal options commented |
+| `phil/content-transfer-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_content_transfer.yaml`, with the import on, its target site to write and no source site yet |
 | `phil/conversation-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_conversation.yaml` and the routes of `config/routes/phil_conversation.yaml`, and adds `PHIL_CONVERSATION_KEY` to `.env` |
 | `phil/cors-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_cors.yaml`, and adds `CORS_ALLOW_ORIGIN` to `.env` |
 | `phil/courses-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_courses.yaml` and the routes of `config/routes/phil_courses.yaml`, and adds `PHIL_COURSES_CONTENT_URL` and `PHIL_COURSES_HOME_PAGE` to `.env` |
@@ -59,6 +60,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/legal-notices-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_legal_notices.yaml`, the routes of `config/routes/phil_legal_notices.yaml` and the legal notice and privacy policy to fill in `legal/`, in English and in French |
 | `phil/library-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_library.yaml` and the routes of `config/routes/phil_library.yaml` |
 | `phil/licensing-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_licensing.yaml` |
+| `phil/live-stream-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_live_stream.yaml` with its two options |
 | `phil/lti-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_lti.yaml` and the routes of `config/routes/phil_lti.yaml`, and adds `LTI_MASTER_KEY` to `.env` |
 | `phil/map-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_map.yaml` and the routes of `config/routes/phil_map.yaml` |
 | `phil/mentions-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_mentions.yaml` and `src/Mentions/Members.php`, the member directory to fill |
