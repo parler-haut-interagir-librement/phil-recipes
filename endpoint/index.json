@@ -70,6 +70,9 @@
         "phil/commerce-wholesale-bundle": [
             "0.1"
         ],
+        "phil/content-transfer-bundle": [
+            "0.1"
+        ],
         "phil/conversation-bundle": [
             "0.1"
         ],
@@ -142,6 +145,9 @@
             "0.1"
         ],
         "phil/licensing-bundle": [
+            "0.1"
+        ],
+        "phil/live-stream-bundle": [
             "0.1"
         ],
         "phil/lti-bundle": [
