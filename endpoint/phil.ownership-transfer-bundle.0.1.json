@@ -1,0 +1,44 @@
+{
+    "manifests": {
+        "phil/ownership-transfer-bundle": {
+            "manifest": {
+                "bundles": {
+                    "Phil\\OwnershipTransferBundle\\PhilOwnershipTransferBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/packages/phil_ownership_transfer.yaml": {
+                    "contents": [
+                        "# The transfers of phil/ownership-transfer-bundle: see vendor/phil/ownership-transfer-bundle/doc/installation.md for",
+                        "# the table and vendor/phil/ownership-transfer-bundle/doc/configuration.md for every option.",
+                        "phil_ownership_transfer:",
+                        "    # The application's service that says who owns a resource and moves it: write it, then name it here.",
+                        "    owners: App\\Ownership\\OwnerRegistry",
+                        "    expire:",
+                        "        # The offers whose time ran out ended every hour, by Symfony Scheduler.",
+                        "        schedule:",
+                        "            enabled: true",
+                        ""
+                    ],
+                    "executable": false
+                },
+                "config/routes/phil_ownership_transfer.yaml": {
+                    "contents": [
+                        "# The pages of the transfers: the offers of the member signed in, and the page of each resource for its owner.",
+                        "phil_ownership_transfer:",
+                        "    resource: '@PhilOwnershipTransferBundle/config/routes.php'",
+                        "    prefix: /transfers",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "2009f884dd129abe1f944e4c6ac3ba1d952b1240"
+        }
+    }
+}

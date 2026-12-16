@@ -7,6 +7,9 @@
         "phil/accessibility-statement-bundle": [
             "0.1"
         ],
+        "phil/age-gate-bundle": [
+            "0.1"
+        ],
         "phil/ai-bundle": [
             "0.1"
         ],
@@ -89,7 +92,13 @@
         "phil/data-table-bundle": [
             "0.1"
         ],
+        "phil/digital-downloads-bundle": [
+            "0.1"
+        ],
         "phil/document-import-bundle": [
+            "0.1"
+        ],
+        "phil/elections-bundle": [
             "0.1"
         ],
         "phil/email-address-bundle": [
@@ -135,6 +144,9 @@
         "phil/identity-provider-google-bundle": [
             "0.1"
         ],
+        "phil/inbound-mail-bundle": [
+            "0.1"
+        ],
         "phil/incident-mode-bundle": [
             "0.1"
         ],
@@ -148,6 +160,9 @@
             "0.1"
         ],
         "phil/live-stream-bundle": [
+            "0.1"
+        ],
+        "phil/lodging-bundle": [
             "0.1"
         ],
         "phil/lti-bundle": [
@@ -183,6 +198,9 @@
         "phil/outbox-bundle": [
             "0.1",
             "0.2"
+        ],
+        "phil/ownership-transfer-bundle": [
+            "0.1"
         ],
         "phil/privacy-bundle": [
             "0.2"
@@ -244,6 +262,9 @@
         "phil/timeline-bundle": [
             "0.1"
         ],
+        "phil/timezone-display-bundle": [
+            "0.1"
+        ],
         "phil/trust-levels-bundle": [
             "0.1"
         ],
@@ -257,6 +278,9 @@
             "0.1"
         ],
         "phil/ux-easyadmin-bundle": [
+            "0.1"
+        ],
+        "phil/verification-marks-bundle": [
             "0.1"
         ],
         "phil/virtual-classroom-bundle": [

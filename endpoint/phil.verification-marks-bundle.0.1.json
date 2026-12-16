@@ -1,0 +1,42 @@
+{
+    "manifests": {
+        "phil/verification-marks-bundle": {
+            "manifest": {
+                "bundles": {
+                    "Phil\\VerificationMarksBundle\\PhilVerificationMarksBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/packages/phil_verification_marks.yaml": {
+                    "contents": [
+                        "# The marks of phil/verification-marks-bundle: see vendor/phil/verification-marks-bundle/doc/installation.md for the",
+                        "# tables and vendor/phil/verification-marks-bundle/doc/configuration.md for every option.",
+                        "phil_verification_marks:",
+                        "    recheck:",
+                        "        # A batch of links and domains checked again every hour, by Symfony Scheduler.",
+                        "        schedule:",
+                        "            enabled: true",
+                        ""
+                    ],
+                    "executable": false
+                },
+                "config/routes/phil_verification_marks.yaml": {
+                    "contents": [
+                        "# The pages of the marks: the marks of the member signed in, and the forms of the verifiers.",
+                        "phil_verification_marks:",
+                        "    resource: '@PhilVerificationMarksBundle/config/routes.php'",
+                        "    prefix: /verification",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "aaf35d1382b1a8283b6860789d07a7577b814873"
+        }
+    }
+}
