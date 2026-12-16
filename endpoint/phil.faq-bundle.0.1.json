@@ -39,9 +39,9 @@
                 "post-install.txt": {
                     "contents": [
                         "  * Install the recipes of the kit the questions draw:",
-                        "    <comment>php bin/console ux:install button --kit=github.com/parler-haut-interagir-librement/ux-kit</>",
-                        "    <comment>php bin/console ux:install input --kit=github.com/parler-haut-interagir-librement/ux-kit</>",
-                        "    <comment>php bin/console ux:install copy-button --kit=github.com/parler-haut-interagir-librement/ux-kit</>",
+                        "    <comment>php bin/console ux:install button --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle</>",
+                        "    <comment>php bin/console ux:install input --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle</>",
+                        "    <comment>php bin/console ux:install copy-button --kit=github.com/parler-haut-interagir-librement/ux-kit-bundle</>",
                         "  * Create the tables: <comment>php bin/console make:migration</> then <comment>php bin/console doctrine:migrations:migrate</>.",
                         "  * Set <comment>contact_url</> in <comment>config/packages/phil_faq.yaml</>, then open <comment>/faq/</>.",
                         ""
@@ -49,7 +49,7 @@
                     "executable": false
                 }
             },
-            "ref": "c6e2dae4b30a9fb0dc217b4ccf299bab98529534"
+            "ref": "76f3f2ff610aaa5dd0aefca0b4b3dda11011f9e8"
         }
     }
 }
