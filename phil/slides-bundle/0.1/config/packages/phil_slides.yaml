@@ -1,4 +1,4 @@
-# The slides of phil/slides: see vendor/phil/slides/doc/configuration.md for every option.
+# The slides of phil/slides-bundle: see vendor/phil/slides-bundle/doc/configuration.md for every option.
 phil_slides:
     # Where a document is cut: auto (its separators when it has one, its headings otherwise), separators, headings or both.
     split: auto
