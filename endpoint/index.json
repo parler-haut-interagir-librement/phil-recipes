@@ -128,6 +128,9 @@
         "phil/forms-bundle": [
             "0.1"
         ],
+        "phil/fraud-signals-bundle": [
+            "0.1"
+        ],
         "phil/helpdesk-bundle": [
             "0.1"
         ],
