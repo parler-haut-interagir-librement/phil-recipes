@@ -72,7 +72,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/mentions-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_mentions.yaml` and `src/Mentions/Members.php`, the member directory to fill |
 | `phil/mentoring-bundle` | 0.1 | Registers the bundle |
 | `phil/moderation-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_moderation.yaml` and the routes of `config/routes/phil_moderation.yaml` |
-| `phil/newsletter-archive` | 0.1 | Registers the bundle, writes `config/packages/phil_newsletter_archive.yaml` and the routes of `config/routes/phil_newsletter_archive.yaml` |
+| `phil/newsletter-archive-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_newsletter_archive.yaml` and the routes of `config/routes/phil_newsletter_archive.yaml` |
 | `phil/newsletter-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_newsletter.yaml` and the routes of `config/routes/phil_newsletter.yaml`, and adds `NEWSLETTER_SECRET` to `.env` |
 | `phil/onboarding-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_onboarding.yaml` and the routes of `config/routes/phil_onboarding.yaml` |
 | `phil/organizations-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_organizations.yaml`, and adds `ORGANIZATIONS_INVITATION_KEY` to `.env` |
@@ -90,7 +90,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/shifts-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_shifts.yaml` and the routes of `config/routes/phil_shifts.yaml` |
 | `phil/short-link-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_short_link.yaml` and the routes of `config/routes/phil_short_link.yaml`, and adds `SHORT_LINK_HOST` and `SHORT_LINK_TARGET_HOST` to `.env` |
 | `phil/sites-console-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_sites_console.yaml` and the routes of `config/routes/phil_sites_console.yaml` |
-| `phil/slides` | 0.1 | Registers the bundle, writes `config/packages/phil_slides.yaml` and the routes of `config/routes/phil_slides.yaml` |
+| `phil/slides-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_slides.yaml` and the routes of `config/routes/phil_slides.yaml` |
 | `phil/sms-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_sms.yaml`, with its consent store and webhooks commented |
 | `phil/status-page-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_status_page.yaml` and the routes of `config/routes/phil_status_page.yaml` |
 | `phil/stockroom-bundle` | 0.1 | Registers the bundle and writes `config/packages/phil_stockroom.yaml` |

@@ -184,7 +184,7 @@
             "0.1",
             "0.3"
         ],
-        "phil/newsletter-archive": [
+        "phil/newsletter-archive-bundle": [
             "0.1"
         ],
         "phil/newsletter-bundle": [
@@ -241,7 +241,7 @@
         "phil/sites-console-bundle": [
             "0.1"
         ],
-        "phil/slides": [
+        "phil/slides-bundle": [
             "0.1"
         ],
         "phil/sms-bundle": [

@@ -1,9 +1,9 @@
 {
     "manifests": {
-        "phil/slides": {
+        "phil/slides-bundle": {
             "manifest": {
                 "bundles": {
-                    "Phil\\Slides\\PhilSlidesBundle": [
+                    "Phil\\SlidesBundle\\PhilSlidesBundle": [
                         "all"
                     ]
                 },
@@ -14,7 +14,7 @@
             "files": {
                 "config/packages/phil_slides.yaml": {
                     "contents": [
-                        "# The slides of phil/slides: see vendor/phil/slides/doc/configuration.md for every option.",
+                        "# The slides of phil/slides-bundle: see vendor/phil/slides-bundle/doc/configuration.md for every option.",
                         "phil_slides:",
                         "    # Where a document is cut: auto (its separators when it has one, its headings otherwise), separators, headings or both.",
                         "    split: auto",
@@ -31,8 +31,8 @@
                 "config/routes/phil_slides.yaml": {
                     "contents": [
                         "# The presenter view of a deck and the PDF of the deck with its notes, for the role phil_slides.presenter_role only.",
-                        "# Uncomment to serve them, behind the firewall, once a service implements Phil\\Slides\\Application\\Contract\\PresentedDecks",
-                        "# (see vendor/phil/slides/doc/presenter.md). The audience page stays a route of the application's own.",
+                        "# Uncomment to serve them, behind the firewall, once a service implements Phil\\SlidesBundle\\Application\\Contract\\PresentedDecks",
+                        "# (see vendor/phil/slides-bundle/doc/presenter.md). The audience page stays a route of the application's own.",
                         "#",
                         "#phil_slides_presenter:",
                         "#    resource: '@PhilSlidesBundle/config/routes.php'",
@@ -42,7 +42,7 @@
                     "executable": false
                 }
             },
-            "ref": "3e686aba1397bbfc5de35d2eb79e01da9d0c4c41"
+            "ref": "67e9c1f8735d1faaa91d4e45d6696a651b114c77"
         }
     }
 }

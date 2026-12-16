@@ -1,6 +1,6 @@
 {
     "bundles": {
-        "Phil\\Slides\\PhilSlidesBundle": ["all"]
+        "Phil\\NewsletterArchiveBundle\\PhilNewsletterArchiveBundle": ["all"]
     },
     "copy-from-recipe": {
         "config/": "%CONFIG_DIR%/"
