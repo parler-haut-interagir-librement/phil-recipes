@@ -55,6 +55,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/feed-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_feed.yaml` and the routes of `config/routes/phil_feed.yaml` |
 | `phil/follow-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_follow.yaml` and the routes of `config/routes/phil_follow.yaml` |
 | `phil/forms-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_forms.yaml` and the routes of `config/routes/phil_forms.yaml` |
+| `phil/fraud-signals-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_fraud_signals.yaml`, which observes first, with country mismatches, card attempts and velocity on, and the IP and email domain lists commented |
 | `phil/helpdesk-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_helpdesk.yaml` and the routes of `config/routes/phil_helpdesk.yaml` |
 | `phil/identity-provider-apple-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_identity_provider_apple.yaml` and the routes of `config/routes/phil_identity_provider_apple.yaml`, and adds `APPLE_SERVICES_ID`, `APPLE_TEAM_ID` and `APPLE_KEY_ID` to `.env`, with the receiver of Apple's notifications, its required `audiences` and its two unlinking options commented |
 | `phil/identity-provider-bundle` | 0.1, 0.3 | Registers the bundle, writes `config/packages/phil_identity_provider.yaml` and the routes of `config/routes/phil_identity_provider.yaml`; from 0.3, with `public_origin` read from `APP_PUBLIC_ORIGIN` |
