@@ -235,6 +235,9 @@
         "phil/search-console-bundle": [
             "0.1"
         ],
+        "phil/secrets-rotation-bundle": [
+            "0.1"
+        ],
         "phil/settings-bundle": [
             "0.1"
         ],
