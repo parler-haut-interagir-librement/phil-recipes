@@ -43,6 +43,9 @@
         "phil/commerce-logistics-bundle": [
             "0.1"
         ],
+        "phil/commerce-paypal-bundle": [
+            "0.1"
+        ],
         "phil/commerce-pos-bundle": [
             "0.1"
         ],
@@ -59,6 +62,9 @@
             "0.1"
         ],
         "phil/commerce-stored-value-bundle": [
+            "0.1"
+        ],
+        "phil/commerce-storefront-bundle": [
             "0.1"
         ],
         "phil/commerce-stripe-bundle": [
