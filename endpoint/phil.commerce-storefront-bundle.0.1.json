@@ -1,0 +1,41 @@
+{
+    "manifests": {
+        "phil/commerce-storefront-bundle": {
+            "manifest": {
+                "bundles": {
+                    "Phil\\CommerceStorefrontBundle\\PhilCommerceStorefrontBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/packages/phil_commerce_storefront.yaml": {
+                    "contents": [
+                        "# The storefront of the shop: see vendor/phil/commerce-storefront-bundle/doc/configuration.md for every option.",
+                        "phil_commerce_storefront:",
+                        "    # The payment methods a buyer chooses among, each answered by a PaymentGateway of phil/commerce-bundle.",
+                        "    payment_methods: [card]",
+                        "    # The tax zone of a shipping address, a zone of phil_commerce.tax_rates.",
+                        "    tax_zones: {}",
+                        ""
+                    ],
+                    "executable": false
+                },
+                "config/routes/phil_commerce_storefront.yaml": {
+                    "contents": [
+                        "# The storefront's pages, under the prefix of your choice.",
+                        "phil_commerce_storefront:",
+                        "    resource: '@PhilCommerceStorefrontBundle/config/routes.php'",
+                        "    prefix: /shop",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "3b22dd072b12b54ae2abf34d81991a8e6e1d922a"
+        }
+    }
+}

@@ -35,7 +35,9 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/circuit-breaker-bundle` | 0.2 | Registers the bundle, writes `config/packages/phil_circuit_breaker.yaml`, with its options and an example circuit commented |
 | `phil/commerce-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce.yaml` and the routes of `config/routes/phil_commerce.yaml` |
 | `phil/commerce-consignment-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce_consignment.yaml` |
+| `phil/commerce-paypal-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce_paypal.yaml`, its credentials and webhook id read from Symfony secrets, in the sandbox, manual capture commented |
 | `phil/commerce-reports-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce_reports.yaml` |
+| `phil/commerce-storefront-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce_storefront.yaml`, card payments and no tax zone yet, and the routes of `config/routes/phil_commerce_storefront.yaml`, under `/shop` |
 | `phil/commerce-stripe-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce_stripe.yaml`, its keys read from Symfony secrets and the terminal options commented |
 | `phil/content-transfer-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_content_transfer.yaml`, with the import on, its target site to write and no source site yet |
 | `phil/conversation-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_conversation.yaml` and the routes of `config/routes/phil_conversation.yaml`, and adds `PHIL_CONVERSATION_KEY` to `.env` |
