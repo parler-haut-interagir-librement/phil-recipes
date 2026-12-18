@@ -180,6 +180,9 @@
         "phil/map-bundle": [
             "0.1"
         ],
+        "phil/mcp-bundle": [
+            "0.1"
+        ],
         "phil/mentions-bundle": [
             "0.1"
         ],
