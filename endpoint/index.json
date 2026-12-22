@@ -4,6 +4,9 @@
         "phil/abandoned-cart-bundle": [
             "0.1"
         ],
+        "phil/accessibility-info-bundle": [
+            "0.1"
+        ],
         "phil/accessibility-statement-bundle": [
             "0.1"
         ],
@@ -98,10 +101,16 @@
         "phil/data-table-bundle": [
             "0.1"
         ],
+        "phil/delegated-accounts-bundle": [
+            "0.1"
+        ],
         "phil/digital-downloads-bundle": [
             "0.1"
         ],
         "phil/document-import-bundle": [
+            "0.1"
+        ],
+        "phil/easy-read-bundle": [
             "0.1"
         ],
         "phil/elections-bundle": [
@@ -233,7 +242,8 @@
             "0.1"
         ],
         "phil/scheduling-poll-bundle": [
-            "0.1"
+            "0.1",
+            "0.3"
         ],
         "phil/search-console-bundle": [
             "0.1"

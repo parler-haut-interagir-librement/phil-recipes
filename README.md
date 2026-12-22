@@ -26,6 +26,7 @@ A `composer require` of a package listed here then applies its recipe.
 | Package | Versions | What the recipe does |
 |---|---|---|
 | `phil/abandoned-cart-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_abandoned_cart.yaml`, turned off until the sender and the sending are given |
+| `phil/accessibility-info-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_accessibility_info.yaml`, its options commented, and the routes of `config/routes/phil_accessibility_info.yaml` |
 | `phil/accessibility-statement-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_accessibility_statement.yaml` and the routes of `config/routes/phil_accessibility_statement.yaml` |
 | `phil/age-gate-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_age_gate.yaml`, its age brackets commented, and the route of the age form in `config/routes/phil_age_gate.yaml`, under `/age` |
 | `phil/assessment-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_assessment.yaml` and the routes of `config/routes/phil_assessment.yaml`, under `/assessment` |
@@ -45,8 +46,10 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/courses-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_courses.yaml` and the routes of `config/routes/phil_courses.yaml`, and adds `PHIL_COURSES_CONTENT_URL` and `PHIL_COURSES_HOME_PAGE` to `.env` |
 | `phil/currency-display` | 0.1 | Registers the bundle, writes `config/packages/phil_currency_display.yaml` and the route of the currency menu in `config/routes/phil_currency_display.yaml` |
 | `phil/data-table-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_data_table.yaml` and the routes of `config/routes/phil_data_table.yaml` |
+| `phil/delegated-accounts-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_delegated_accounts.yaml`, the delegations and the acting accounts kept through Doctrine DBAL |
 | `phil/digital-downloads-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_digital_downloads.yaml`, with the catalog to write and the pages commented |
 | `phil/document-import-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_document_import.yaml` |
+| `phil/easy-read-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_easy_read.yaml` |
 | `phil/elections-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_elections.yaml`, its managers and scrutineers commented |
 | `phil/email-address-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_email_address.yaml` and the routes of `config/routes/phil_email_address.yaml` |
 | `phil/email-templates-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_email_templates.yaml`, the admin routes of `config/routes/phil_email_templates_admin.yaml`, and an `email_templates/` folder with its README |
@@ -87,7 +90,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/reservation-bundle` | 0.1 | Registers the bundle |
 | `phil/reviews-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_reviews.yaml` and the routes of `config/routes/phil_reviews.yaml` |
 | `phil/saml-sp-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_saml_sp.yaml` and the routes of `config/routes/phil_saml_sp.yaml`, and adds `SAML_SP_CERTIFICATE` and `SAML_SP_PRIVATE_KEY` to `.env` |
-| `phil/scheduling-poll-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_scheduling_poll.yaml` and the routes of `config/routes/phil_scheduling_poll.yaml`, and adds `SCHEDULING_POLL_LINK_KEY` to `.env` |
+| `phil/scheduling-poll-bundle` | 0.1, 0.3 | Registers the bundle, writes `config/packages/phil_scheduling_poll.yaml` and the routes of `config/routes/phil_scheduling_poll.yaml`, and adds `SCHEDULING_POLL_LINK_KEY` to `.env` |
 | `phil/search-console-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_search_console.yaml`, with an example property commented |
 | `phil/secrets-rotation-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_secrets_rotation.yaml`, with no secret yet and an example commented |
 | `phil/settings-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_settings.yaml` and the routes of `config/routes/phil_settings.yaml` |

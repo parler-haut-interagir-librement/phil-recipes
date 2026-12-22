@@ -1,0 +1,46 @@
+{
+    "manifests": {
+        "phil/accessibility-info-bundle": {
+            "manifest": {
+                "bundles": {
+                    "Phil\\AccessibilityInfoBundle\\PhilAccessibilityInfoBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/packages/phil_accessibility_info.yaml": {
+                    "contents": [
+                        "# The accessibility information of the venues and events, kept in two tables of the default connection: run the next",
+                        "# migration to create them. The access needs of the participants are not collected until a KMS seals them, as below;",
+                        "# the configuration guide of phil/accessibility-info-bundle lists the other keys.",
+                        "phil_accessibility_info:",
+                        "    # The role, or the attribute a voter grants on the key, that opens the organiser page; ROLE_ADMIN by default.",
+                        "    # organizer:",
+                        "    #     attribute: ROLE_ORGANIZER",
+                        "    # access_needs:",
+                        "    #     enabled: true",
+                        "    #     kms: app.kms",
+                        "    #     key_id: access-needs",
+                        ""
+                    ],
+                    "executable": false
+                },
+                "config/routes/phil_accessibility_info.yaml": {
+                    "contents": [
+                        "# The public page of each venue or event, at /accessibility-info/{key} in English and /infos-accessibilite/{key} in",
+                        "# French, and the page of its organisers under it, behind the firewall and the attribute of the configuration.",
+                        "phil_accessibility_info:",
+                        "    resource: '@PhilAccessibilityInfoBundle/config/routes.php'",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "6f4e0f529e1fbab7d955664ca01d70889a8ade74"
+        }
+    }
+}
