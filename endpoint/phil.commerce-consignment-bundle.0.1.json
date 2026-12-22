@@ -23,12 +23,16 @@
                         "    #     BOOK-123: consigned_first",
                         "    # The statements' numbers: this prefix, then eight digits.",
                         "    # statement_number_prefix: ST-",
+                        "    # With phil/commerce-returns-bundle, returns go back to their owners, then on the shelf: leave its",
+                        "    # logistics_restocking off. A returns area takes every return; without one, each SKU goes back where it left from.",
+                        "    # returns_restocking:",
+                        "    #     location: returns",
                         ""
                     ],
                     "executable": false
                 }
             },
-            "ref": "f0e4fd6a2e618067d7e918324959673031b4cc86"
+            "ref": "4b37f9cab030ac2b07c63860dc0ebba2749764ec"
         }
     }
 }

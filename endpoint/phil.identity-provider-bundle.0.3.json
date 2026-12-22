@@ -36,7 +36,7 @@
                         "        oidc: false",
                         "    # passkeys: { rp_id: example.com, origins: ['https://example.com'] }",
                         "    # oidc: { issuer: 'https://id.example.com', algorithm: ES256 }",
-                        "    # The modules totp and oidc keep secrets: encrypt them with symfony/key-management.",
+                        "    # The modules totp and oidc keep secrets, encrypted by symfony/key-management: totp refuses to start without the key.",
                         "    # secrets: { kms_key: identity }",
                         "",
                         "when@test:",
@@ -59,7 +59,7 @@
                     "executable": false
                 }
             },
-            "ref": "43cc3779bd6a8d0ca899e74e4a60ce0a516342d2"
+            "ref": "cf21b4349e9418d8c615fc58ecd5ed09418861b5"
         }
     }
 }
