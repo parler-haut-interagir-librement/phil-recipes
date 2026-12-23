@@ -36,6 +36,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/circuit-breaker-bundle` | 0.2 | Registers the bundle, writes `config/packages/phil_circuit_breaker.yaml`, with its options and an example circuit commented |
 | `phil/commerce-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce.yaml` and the routes of `config/routes/phil_commerce.yaml` |
 | `phil/commerce-consignment-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce_consignment.yaml` |
+| `phil/commerce-payment-plans-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce_payment_plans.yaml`, its terms to write, an example commented |
 | `phil/commerce-paypal-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce_paypal.yaml`, its credentials and webhook id read from Symfony secrets, in the sandbox, manual capture commented |
 | `phil/commerce-reports-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce_reports.yaml` |
 | `phil/commerce-storefront-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce_storefront.yaml`, card payments and no tax zone yet, and the routes of `config/routes/phil_commerce_storefront.yaml`, under `/shop` |
@@ -91,6 +92,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/reactions-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_reactions.yaml`, the routes of `config/routes/phil_reactions.yaml` and `src/Reactions/CurrentMember.php`, the member service to fill |
 | `phil/reservation-bundle` | 0.1 | Registers the bundle |
 | `phil/reviews-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_reviews.yaml` and the routes of `config/routes/phil_reviews.yaml` |
+| `phil/roadmap-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_roadmap.yaml`, its editors to name |
 | `phil/saml-sp-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_saml_sp.yaml` and the routes of `config/routes/phil_saml_sp.yaml`, and adds `SAML_SP_CERTIFICATE` and `SAML_SP_PRIVATE_KEY` to `.env` |
 | `phil/scheduling-poll-bundle` | 0.1, 0.3 | Registers the bundle, writes `config/packages/phil_scheduling_poll.yaml` and the routes of `config/routes/phil_scheduling_poll.yaml`, and adds `SCHEDULING_POLL_LINK_KEY` to `.env` |
 | `phil/search-console-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_search_console.yaml`, with an example property commented |

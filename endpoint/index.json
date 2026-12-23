@@ -46,6 +46,9 @@
         "phil/commerce-logistics-bundle": [
             "0.1"
         ],
+        "phil/commerce-payment-plans-bundle": [
+            "0.1"
+        ],
         "phil/commerce-paypal-bundle": [
             "0.1"
         ],
@@ -242,6 +245,9 @@
             "0.1"
         ],
         "phil/reviews-bundle": [
+            "0.1"
+        ],
+        "phil/roadmap-bundle": [
             "0.1"
         ],
         "phil/saml-sp-bundle": [

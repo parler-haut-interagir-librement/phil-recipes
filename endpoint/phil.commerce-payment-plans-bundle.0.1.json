@@ -1,0 +1,35 @@
+{
+    "manifests": {
+        "phil/commerce-payment-plans-bundle": {
+            "manifest": {
+                "bundles": {
+                    "Phil\\CommercePaymentPlansBundle\\PhilCommercePaymentPlansBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/packages/phil_commerce_payment_plans.yaml": {
+                    "contents": [
+                        "# The plans of phil/commerce-payment-plans-bundle: see vendor/phil/commerce-payment-plans-bundle/doc/installation.md for",
+                        "# the tables and vendor/phil/commerce-payment-plans-bundle/doc/configuration.md for every option.",
+                        "phil_commerce_payment_plans:",
+                        "    # No order is offered a plan until terms are written here.",
+                        "    plans: {}",
+                        "    #     three_months:",
+                        "    #         instalments: 3",
+                        "    #         interval: P1M",
+                        "    #         currency: CAD",
+                        "    #         minimum: '150.00'",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "a7f619c6c80c13c191193e8028fb96a85ff37d37"
+        }
+    }
+}

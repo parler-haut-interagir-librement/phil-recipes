@@ -1,0 +1,30 @@
+{
+    "manifests": {
+        "phil/roadmap-bundle": {
+            "manifest": {
+                "bundles": {
+                    "Phil\\RoadmapBundle\\PhilRoadmapBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/packages/phil_roadmap.yaml": {
+                    "contents": [
+                        "# The roadmap of phil/roadmap-bundle: see vendor/phil/roadmap-bundle/doc/installation.md for the tables and",
+                        "# vendor/phil/roadmap-bundle/doc/configuration.md for every option.",
+                        "phil_roadmap:",
+                        "    # The identifiers of the members who edit every roadmap: nobody until one is written here, or a policy is named.",
+                        "    editors: []",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "ed0daa666c09aa1403f0ec83cc26cc6ef908b2f1"
+        }
+    }
+}
