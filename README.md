@@ -67,6 +67,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/identity-provider-google` | 0.1 | Registers the bundle, writes `config/packages/phil_identity_provider_google.yaml` and the routes of `config/routes/phil_identity_provider_google.yaml`, and adds `GOOGLE_CLIENT_ID` to `.env` |
 | `phil/inbound-mail-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_inbound_mail.yaml`, with the key `inbound-mail` and the KeyManagement client it needs, and its trusted servers and routes commented |
 | `phil/incident-mode-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_incident_mode.yaml` and the routes of `config/routes/phil_incident_mode.yaml` |
+| `phil/indexnow-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_indexnow.yaml`, turned off in dev and test, and the route of the key file in `config/routes/phil_indexnow.yaml`, and adds `INDEXNOW_KEY` to `.env` |
 | `phil/legal-notices-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_legal_notices.yaml`, the routes of `config/routes/phil_legal_notices.yaml` and the legal notice and privacy policy to fill in `legal/`, in English and in French |
 | `phil/library-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_library.yaml` and the routes of `config/routes/phil_library.yaml` |
 | `phil/licensing-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_licensing.yaml` |
@@ -84,6 +85,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/organizations-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_organizations.yaml`, and adds `ORGANIZATIONS_INVITATION_KEY` to `.env` |
 | `phil/outbox-bundle` | 0.1, 0.2 | Registers the bundle, writes `config/packages/phil_outbox.yaml`; from 0.2, with `relay.unknown_type_grace` |
 | `phil/ownership-transfer-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_ownership_transfer.yaml`, with the owners' service to write and the hourly expiry, and the routes of `config/routes/phil_ownership_transfer.yaml`, under `/transfers` |
+| `phil/press-kit-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_press_kit.yaml` and the routes of `config/routes/phil_press_kit.yaml`, under `/press` |
 | `phil/privacy-bundle` | 0.2 | Registers the bundle, writes `config/packages/phil_privacy.yaml`, with `public_origin` read from `APP_PUBLIC_ORIGIN` |
 | `phil/pwa-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_pwa.yaml` and the routes of `config/routes/phil_pwa.yaml` |
 | `phil/reactions-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_reactions.yaml`, the routes of `config/routes/phil_reactions.yaml` and `src/Reactions/CurrentMember.php`, the member service to fill |
@@ -92,6 +94,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/saml-sp-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_saml_sp.yaml` and the routes of `config/routes/phil_saml_sp.yaml`, and adds `SAML_SP_CERTIFICATE` and `SAML_SP_PRIVATE_KEY` to `.env` |
 | `phil/scheduling-poll-bundle` | 0.1, 0.3 | Registers the bundle, writes `config/packages/phil_scheduling_poll.yaml` and the routes of `config/routes/phil_scheduling_poll.yaml`, and adds `SCHEDULING_POLL_LINK_KEY` to `.env` |
 | `phil/search-console-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_search_console.yaml`, with an example property commented |
+| `phil/secret-santa-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_secret_santa.yaml`, its sealing secret read from the Symfony secret `SECRET_SANTA_SECRET`, to create |
 | `phil/secrets-rotation-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_secrets_rotation.yaml`, with no secret yet and an example commented |
 | `phil/settings-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_settings.yaml` and the routes of `config/routes/phil_settings.yaml` |
 | `phil/shifts-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_shifts.yaml` and the routes of `config/routes/phil_shifts.yaml` |
@@ -107,6 +110,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/timeline-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_timeline.yaml`, with its store and a first timeline commented |
 | `phil/timezone-display-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_timezone_display.yaml`, the site's zone commented, and the route of `config/routes/phil_timezone_display.yaml`, under `/time-zone` |
 | `phil/trust-levels-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_trust_levels.yaml`, with the daily evaluation by Symfony Scheduler, and adds `TRUST_PSEUDONYMS_KEY` to `.env` |
+| `phil/user-blocks-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_user_blocks.yaml`, with the daily purge of what has ended and the settings page commented |
 | `phil/user-secrets-bundle` | 0.1 | Registers the bundle and Symfony's KeyManagementBundle, writes `config/packages/phil_user_secrets.yaml` and `config/packages/key_management.yaml`, and adds `USER_SECRETS_KEY_2026` to `.env` |
 | `phil/ux-css` | 0.1 | Writes `config/packages/phil_ux_css.yaml`, which maps `dist/` in AssetMapper as `phil-ux` |
 | `phil/ux-easyadmin-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_ux_easy_admin.yaml` |

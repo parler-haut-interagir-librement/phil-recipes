@@ -1,0 +1,51 @@
+{
+    "manifests": {
+        "phil/indexnow-bundle": {
+            "manifest": {
+                "bundles": {
+                    "Phil\\IndexnowBundle\\PhilIndexnowBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                },
+                "env": {
+                    "#1": "The IndexNow key of the site: 8 to 128 letters, digits or hyphens; keep it in the secrets",
+                    "INDEXNOW_KEY": ""
+                }
+            },
+            "files": {
+                "config/packages/phil_indexnow.yaml": {
+                    "contents": [
+                        "# The sites whose pages phil/indexnow-bundle submits to IndexNow, each with its key: see",
+                        "# vendor/phil/indexnow-bundle/doc/configuration.md for every option.",
+                        "phil_indexnow:",
+                        "    sites:",
+                        "        - { host: example.org, key: '%env(INDEXNOW_KEY)%' }",
+                        "",
+                        "when@dev:",
+                        "    phil_indexnow:",
+                        "        enabled: false",
+                        "",
+                        "when@test:",
+                        "    phil_indexnow:",
+                        "        enabled: false",
+                        ""
+                    ],
+                    "executable": false
+                },
+                "config/routes/phil_indexnow.yaml": {
+                    "contents": [
+                        "# The key file of each site, at /{key}.txt.",
+                        "phil_indexnow:",
+                        "    resource: '@PhilIndexnowBundle/config/routes.php'",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "82754854b7373d7ea1a691a0bb2fd26f9f016807"
+        }
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "manifests": {
+        "phil/press-kit-bundle": {
+            "manifest": {
+                "bundles": {
+                    "Phil\\PressKitBundle\\PhilPressKitBundle": [
+                        "all"
+                    ]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/packages/phil_press_kit.yaml": {
+                    "contents": [
+                        "# The press kits of phil/press-kit-bundle, in the Doctrine table phil_press_kit_kit: see",
+                        "# vendor/phil/press-kit-bundle/doc/installation.md for the table and vendor/phil/press-kit-bundle/doc/configuration.md",
+                        "# for every option.",
+                        "phil_press_kit: ~",
+                        ""
+                    ],
+                    "executable": false
+                },
+                "config/routes/phil_press_kit.yaml": {
+                    "contents": [
+                        "# The public pages of the published press kits: the kit, its ZIP archive and the files of its media.",
+                        "phil_press_kit:",
+                        "    resource: '@PhilPressKitBundle/config/routes.php'",
+                        "    prefix: /press",
+                        ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "b38b0e82e2623cddd3e002d81f002402ffe52c8d"
+        }
+    }
+}
