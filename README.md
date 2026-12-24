@@ -81,7 +81,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/mentoring-bundle` | 0.1 | Registers the bundle |
 | `phil/moderation-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_moderation.yaml` and the routes of `config/routes/phil_moderation.yaml` |
 | `phil/newsletter-archive-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_newsletter_archive.yaml` and the routes of `config/routes/phil_newsletter_archive.yaml` |
-| `phil/newsletter-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_newsletter.yaml` and the routes of `config/routes/phil_newsletter.yaml`, and adds `NEWSLETTER_SECRET` to `.env` |
+| `phil/newsletter-bundle` | 0.1, 0.5, 0.9 | Registers the bundle, writes `config/packages/phil_newsletter.yaml` and the routes of `config/routes/phil_newsletter.yaml`, and adds `NEWSLETTER_SECRET` to `.env`; from 0.9, with the DKIM selectors to name and the checks before sending turned off in dev and test |
 | `phil/onboarding-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_onboarding.yaml` and the routes of `config/routes/phil_onboarding.yaml` |
 | `phil/organizations-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_organizations.yaml`, and adds `ORGANIZATIONS_INVITATION_KEY` to `.env` |
 | `phil/outbox-bundle` | 0.1, 0.2 | Registers the bundle, writes `config/packages/phil_outbox.yaml`; from 0.2, with `relay.unknown_type_grace` |
