@@ -46,6 +46,9 @@
         "phil/commerce-logistics-bundle": [
             "0.1"
         ],
+        "phil/commerce-payment-plans-bundle": [
+            "0.1"
+        ],
         "phil/commerce-paypal-bundle": [
             "0.1"
         ],
@@ -168,6 +171,9 @@
         "phil/incident-mode-bundle": [
             "0.1"
         ],
+        "phil/indexnow-bundle": [
+            "0.1"
+        ],
         "phil/legal-notices-bundle": [
             "0.1"
         ],
@@ -223,6 +229,9 @@
         "phil/ownership-transfer-bundle": [
             "0.1"
         ],
+        "phil/press-kit-bundle": [
+            "0.1"
+        ],
         "phil/privacy-bundle": [
             "0.2"
         ],
@@ -238,6 +247,9 @@
         "phil/reviews-bundle": [
             "0.1"
         ],
+        "phil/roadmap-bundle": [
+            "0.1"
+        ],
         "phil/saml-sp-bundle": [
             "0.1"
         ],
@@ -246,6 +258,9 @@
             "0.3"
         ],
         "phil/search-console-bundle": [
+            "0.1"
+        ],
+        "phil/secret-santa-bundle": [
             "0.1"
         ],
         "phil/secrets-rotation-bundle": [
@@ -294,6 +309,9 @@
             "0.1"
         ],
         "phil/usage-meter-bundle": [
+            "0.1"
+        ],
+        "phil/user-blocks-bundle": [
             "0.1"
         ],
         "phil/user-secrets-bundle": [
