@@ -31,6 +31,9 @@
         "phil/calendar-bundle": [
             "0.1"
         ],
+        "phil/carpool-bundle": [
+            "0.1"
+        ],
         "phil/circuit-breaker-bundle": [
             "0.2"
         ],
