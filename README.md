@@ -94,7 +94,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/reviews-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_reviews.yaml` and the routes of `config/routes/phil_reviews.yaml` |
 | `phil/roadmap-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_roadmap.yaml`, its editors to name |
 | `phil/saml-sp-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_saml_sp.yaml` and the routes of `config/routes/phil_saml_sp.yaml`, and adds `SAML_SP_CERTIFICATE` and `SAML_SP_PRIVATE_KEY` to `.env` |
-| `phil/scheduling-poll-bundle` | 0.1, 0.3 | Registers the bundle, writes `config/packages/phil_scheduling_poll.yaml` and the routes of `config/routes/phil_scheduling_poll.yaml`, and adds `SCHEDULING_POLL_LINK_KEY` to `.env` |
+| `phil/scheduling-poll-bundle` | 0.1, 0.3, 0.4 | Registers the bundle, writes `config/packages/phil_scheduling_poll.yaml` and the routes of `config/routes/phil_scheduling_poll.yaml`, and adds `SCHEDULING_POLL_LINK_KEY` to `.env`; from 0.4, with the limit of the public page commented |
 | `phil/search-console-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_search_console.yaml`, with an example property commented |
 | `phil/secret-santa-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_secret_santa.yaml`, its sealing secret read from the Symfony secret `SECRET_SANTA_SECRET`, to create |
 | `phil/secrets-rotation-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_secrets_rotation.yaml`, with no secret yet and an example commented |
@@ -106,7 +106,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/sms-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_sms.yaml`, with its consent store and webhooks commented |
 | `phil/status-page-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_status_page.yaml` and the routes of `config/routes/phil_status_page.yaml` |
 | `phil/stockroom-bundle` | 0.1 | Registers the bundle and writes `config/packages/phil_stockroom.yaml` |
-| `phil/survey-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_survey.yaml` and the routes of `config/routes/phil_survey.yaml` |
+| `phil/survey-bundle` | 0.1, 0.4 | Registers the bundle, writes `config/packages/phil_survey.yaml` and the routes of `config/routes/phil_survey.yaml`; from 0.4, with the limit of the public form commented |
 | `phil/tasks-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_tasks.yaml`, with its team policy commented |
 | `phil/terms-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_terms.yaml`, the routes of `config/routes/phil_terms.yaml` and `src/Terms/CurrentMember.php` and `src/Terms/Members.php`, the member services to fill |
 | `phil/timeline-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_timeline.yaml`, with its store and a first timeline commented |
