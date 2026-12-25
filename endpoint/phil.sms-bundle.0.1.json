@@ -17,9 +17,10 @@
                         "# Texts sent and received by phil/sms-bundle through symfony/notifier: name a texter transport in",
                         "# framework.notifier.texter_transports first. See vendor/phil/sms-bundle/doc/configuration.md for every option.",
                         "phil_sms:",
-                        "    # The service, a ConsentStoreInterface, that keeps the consents; until it is set, they live in memory and are lost",
-                        "    # at the end of each process.",
-                        "    # consent_store: App\\Sms\\ConsentStore",
+                        "    # The Doctrine connection whose table phil_sms_consent keeps the proof of consent, or consent_store for a service",
+                        "    # of your own. Until one is set, the consents live in memory, lost at the end of each process, and the bundle",
+                        "    # refuses to boot in the prod environment.",
+                        "    # consent_connection: default",
                         "    # The names of the symfony/webhook routes whose delivery reports and texts received the bundle reads.",
                         "    # remote_event_consumers: [twilio]",
                         ""
@@ -27,7 +28,7 @@
                     "executable": false
                 }
             },
-            "ref": "8778e6ee5720590de4ddd9d6078d804edda554e9"
+            "ref": "9ed44a69e9e6d0ffc6c4968c1650b6ffe1574455"
         }
     }
 }
