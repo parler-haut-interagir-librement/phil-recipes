@@ -96,7 +96,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/saml-sp-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_saml_sp.yaml` and the routes of `config/routes/phil_saml_sp.yaml`, and adds `SAML_SP_CERTIFICATE` and `SAML_SP_PRIVATE_KEY` to `.env` |
 | `phil/scheduling-poll-bundle` | 0.1, 0.3 | Registers the bundle, writes `config/packages/phil_scheduling_poll.yaml` and the routes of `config/routes/phil_scheduling_poll.yaml`, and adds `SCHEDULING_POLL_LINK_KEY` to `.env` |
 | `phil/search-console-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_search_console.yaml`, with an example property commented |
-| `phil/secret-santa-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_secret_santa.yaml`, its sealing secret read from the Symfony secret `SECRET_SANTA_SECRET`, to create |
+| `phil/secret-santa-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_secret_santa.yaml`, and adds `SECRET_SANTA_SECRET`, the sealing secret to set, to `.env` |
 | `phil/secrets-rotation-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_secrets_rotation.yaml`, with no secret yet and an example commented |
 | `phil/settings-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_settings.yaml` and the routes of `config/routes/phil_settings.yaml` |
 | `phil/shifts-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_shifts.yaml` and the routes of `config/routes/phil_shifts.yaml` |
