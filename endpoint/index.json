@@ -157,7 +157,8 @@
         ],
         "phil/identity-provider-bundle": [
             "0.1",
-            "0.3"
+            "0.3",
+            "0.9"
         ],
         "phil/identity-provider-google": [
             "0.1"
@@ -252,7 +253,8 @@
             "0.1"
         ],
         "phil/saml-sp-bundle": [
-            "0.1"
+            "0.1",
+            "0.3"
         ],
         "phil/scheduling-poll-bundle": [
             "0.1",

@@ -64,7 +64,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/fraud-signals-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_fraud_signals.yaml`, which observes first, with country mismatches, card attempts and velocity on, and the IP and email domain lists commented |
 | `phil/helpdesk-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_helpdesk.yaml` and the routes of `config/routes/phil_helpdesk.yaml` |
 | `phil/identity-provider-apple-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_identity_provider_apple.yaml` and the routes of `config/routes/phil_identity_provider_apple.yaml`, and adds `APPLE_SERVICES_ID`, `APPLE_TEAM_ID` and `APPLE_KEY_ID` to `.env`, with the receiver of Apple's notifications, its required `audiences` and its two unlinking options commented |
-| `phil/identity-provider-bundle` | 0.1, 0.3 | Registers the bundle, writes `config/packages/phil_identity_provider.yaml` and the routes of `config/routes/phil_identity_provider.yaml`; from 0.3, with `public_origin` read from `APP_PUBLIC_ORIGIN` |
+| `phil/identity-provider-bundle` | 0.1, 0.3, 0.9 | Registers the bundle, writes `config/packages/phil_identity_provider.yaml` and the routes of `config/routes/phil_identity_provider.yaml`; from 0.3, with `public_origin` read from `APP_PUBLIC_ORIGIN`; from 0.9, without `secrets.allow_plaintext_secrets` in the test environment, an option that version removed |
 | `phil/identity-provider-google` | 0.1 | Registers the bundle, writes `config/packages/phil_identity_provider_google.yaml` and the routes of `config/routes/phil_identity_provider_google.yaml`, and adds `GOOGLE_CLIENT_ID` to `.env` |
 | `phil/inbound-mail-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_inbound_mail.yaml`, with the key `inbound-mail` and the KeyManagement client it needs, and its trusted servers and routes commented |
 | `phil/incident-mode-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_incident_mode.yaml` and the routes of `config/routes/phil_incident_mode.yaml` |
@@ -93,10 +93,10 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/reservation-bundle` | 0.1 | Registers the bundle |
 | `phil/reviews-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_reviews.yaml` and the routes of `config/routes/phil_reviews.yaml` |
 | `phil/roadmap-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_roadmap.yaml`, its editors to name |
-| `phil/saml-sp-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_saml_sp.yaml` and the routes of `config/routes/phil_saml_sp.yaml`, and adds `SAML_SP_CERTIFICATE` and `SAML_SP_PRIVATE_KEY` to `.env` |
+| `phil/saml-sp-bundle` | 0.1, 0.3 | Registers the bundle, writes `config/packages/phil_saml_sp.yaml` and the routes of `config/routes/phil_saml_sp.yaml`, and adds `SAML_SP_CERTIFICATE` and `SAML_SP_PRIVATE_KEY` to `.env`; from 0.3, with `public_origin` read from `APP_PUBLIC_ORIGIN` |
 | `phil/scheduling-poll-bundle` | 0.1, 0.3 | Registers the bundle, writes `config/packages/phil_scheduling_poll.yaml` and the routes of `config/routes/phil_scheduling_poll.yaml`, and adds `SCHEDULING_POLL_LINK_KEY` to `.env` |
 | `phil/search-console-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_search_console.yaml`, with an example property commented |
-| `phil/secret-santa-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_secret_santa.yaml`, its sealing secret read from the Symfony secret `SECRET_SANTA_SECRET`, to create |
+| `phil/secret-santa-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_secret_santa.yaml`, and adds `SECRET_SANTA_SECRET`, the sealing secret to set, to `.env` |
 | `phil/secrets-rotation-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_secrets_rotation.yaml`, with no secret yet and an example commented |
 | `phil/settings-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_settings.yaml` and the routes of `config/routes/phil_settings.yaml` |
 | `phil/shifts-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_shifts.yaml` and the routes of `config/routes/phil_shifts.yaml` |
