@@ -32,6 +32,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/assessment-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_assessment.yaml` and the routes of `config/routes/phil_assessment.yaml`, under `/assessment` |
 | `phil/audio-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_audio.yaml` |
 | `phil/barcode-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_barcode.yaml`, with its defaults commented |
+| `phil/booking-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_booking.yaml`, with the booking page on and an example appointment type commented, and the routes of `config/routes/phil_booking.yaml`, under `/booking` |
 | `phil/calendar-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_calendar.yaml` and the routes of `config/routes/phil_calendar.yaml` |
 | `phil/carpool-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_carpool.yaml`, with the daily purge 14 days after an event, and the routes of `config/routes/phil_carpool.yaml`, under `/carpool` |
 | `phil/circuit-breaker-bundle` | 0.2 | Registers the bundle, writes `config/packages/phil_circuit_breaker.yaml`, with its options and an example circuit commented |
