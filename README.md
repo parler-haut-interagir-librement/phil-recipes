@@ -54,7 +54,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/easy-read-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_easy_read.yaml` |
 | `phil/elections-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_elections.yaml`, its managers and scrutineers commented |
 | `phil/email-address-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_email_address.yaml` and the routes of `config/routes/phil_email_address.yaml` |
-| `phil/email-templates-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_email_templates.yaml`, the admin routes of `config/routes/phil_email_templates_admin.yaml`, and an `email_templates/` folder with its README |
+| `phil/email-templates-bundle` | 0.1, 0.4 | Registers the bundle, writes `config/packages/phil_email_templates.yaml`, the admin routes of `config/routes/phil_email_templates_admin.yaml`, and an `email_templates/` folder with its README; from 0.4, with the sender of commercial emails commented |
 | `phil/embed-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_embed.yaml` and the routes of `config/routes/phil_embed.yaml`, and adds `EMBED_KEY` to `.env` |
 | `phil/error-tracking-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_error_tracking.yaml` and the routes of `config/routes/phil_error_tracking.yaml` |
 | `phil/faq-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_faq.yaml` and the routes of `config/routes/phil_faq.yaml` |

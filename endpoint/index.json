@@ -127,7 +127,8 @@
             "0.1"
         ],
         "phil/email-templates-bundle": [
-            "0.1"
+            "0.1",
+            "0.4"
         ],
         "phil/embed-bundle": [
             "0.1"

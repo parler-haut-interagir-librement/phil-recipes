@@ -23,9 +23,6 @@
                         "    # from: 'Shop <shop@example.com>'",
                         "    # brand: { name: 'Shop', logo: 'https://example.com/logo.png' }",
                         "    # embeds: { directory: '%kernel.project_dir%/email_templates/images' }",
-                        "    # commercial:",
-                        "    #     templates: [promotion]",
-                        "    #     sender: { name: '', mailing_address: '', contact: '' } # one site; with several: sites: { <site>: { \u2026 } }",
                         "    admin:",
                         "        enabled: false",
                         "        role: ROLE_ADMIN",
@@ -56,7 +53,7 @@
                     "executable": false
                 }
             },
-            "ref": "4ce74616dec1bbe35d7d38c71d74bbe397a40fad"
+            "ref": "1019f3ccb98503e57f6bbdbad6d1b80411b64105"
         }
     }
 }
