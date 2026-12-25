@@ -258,7 +258,8 @@
         ],
         "phil/scheduling-poll-bundle": [
             "0.1",
-            "0.3"
+            "0.3",
+            "0.4"
         ],
         "phil/search-console-bundle": [
             "0.1"
@@ -294,7 +295,8 @@
             "0.1"
         ],
         "phil/survey-bundle": [
-            "0.1"
+            "0.1",
+            "0.4"
         ],
         "phil/tasks-bundle": [
             "0.1"
