@@ -48,7 +48,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/currency-display` | 0.1 | Registers the bundle, writes `config/packages/phil_currency_display.yaml` and the route of the currency menu in `config/routes/phil_currency_display.yaml` |
 | `phil/data-table-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_data_table.yaml` and the routes of `config/routes/phil_data_table.yaml` |
 | `phil/delegated-accounts-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_delegated_accounts.yaml`, the delegations and the acting accounts kept through Doctrine DBAL |
-| `phil/digital-downloads-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_digital_downloads.yaml`, with the catalog to write and the pages commented |
+| `phil/digital-downloads-bundle` | 0.1, 0.2 | Registers the bundle, writes `config/packages/phil_digital_downloads.yaml`, with the catalog to write and the pages commented; from 0.2, with `public_origin` among them |
 | `phil/document-import-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_document_import.yaml` |
 | `phil/easy-read-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_easy_read.yaml` |
 | `phil/elections-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_elections.yaml`, its managers and scrutineers commented |
