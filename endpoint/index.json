@@ -28,6 +28,9 @@
         "phil/barcode-bundle": [
             "0.1"
         ],
+        "phil/booking-bundle": [
+            "0.1"
+        ],
         "phil/calendar-bundle": [
             "0.1"
         ],
