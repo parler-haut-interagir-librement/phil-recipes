@@ -37,6 +37,9 @@
         "phil/circuit-breaker-bundle": [
             "0.2"
         ],
+        "phil/classifieds-bundle": [
+            "0.1"
+        ],
         "phil/commerce-bundle": [
             "0.1"
         ],

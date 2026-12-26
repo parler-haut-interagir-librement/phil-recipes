@@ -35,6 +35,7 @@ A `composer require` of a package listed here then applies its recipe.
 | `phil/calendar-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_calendar.yaml` and the routes of `config/routes/phil_calendar.yaml` |
 | `phil/carpool-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_carpool.yaml`, with the daily purge 14 days after an event, and the routes of `config/routes/phil_carpool.yaml`, under `/carpool` |
 | `phil/circuit-breaker-bundle` | 0.2 | Registers the bundle, writes `config/packages/phil_circuit_breaker.yaml`, with its options and an example circuit commented |
+| `phil/classifieds-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_classifieds.yaml`, turned off until the application gives who blocked whom and the ages of its members |
 | `phil/commerce-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce.yaml` and the routes of `config/routes/phil_commerce.yaml` |
 | `phil/commerce-consignment-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce_consignment.yaml` |
 | `phil/commerce-payment-plans-bundle` | 0.1 | Registers the bundle, writes `config/packages/phil_commerce_payment_plans.yaml`, its terms to write, an example commented |
